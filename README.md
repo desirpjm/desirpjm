@@ -35,7 +35,7 @@
 <img src="https://cdn.simpleicons.org/arduino/C94A7C" width="22" height="22" alt="Arduino" />&nbsp;&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/git/E86F9E" width="22" height="22" alt="Git" />&nbsp;&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/figma/C94A7C" width="22" height="22" alt="Figma" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/canva/E86F9E" width="22" height="22" alt="Canva" />&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/canva.svg?color=%23E86F9E" width="22" height="22" alt="Canva" />&nbsp;&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/wix/C94A7C" width="22" height="22" alt="Wix" />&nbsp;&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/notion/E86F9E" width="22" height="22" alt="Notion" />
 </div>
