@@ -1,0 +1,128 @@
+<svg width="860" height="238" viewBox="0 0 860 238" fill="none" xmlns="http://w3.org">
+  <style>
+    .s-title {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      fill: #C94A7C;
+    }
+    .s-badge {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      fill: #C94A7C;
+    }
+    .s-name {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      fill: #C94A7C;
+    }
+    .s-pct {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      fill: #E86F9E;
+    }
+    .s-tag {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 10px;
+      font-weight: 700;
+      fill: #C94A7C;
+    }
+    @keyframes fillBar {
+      0% { transform: scaleX(0); }
+      100% { transform: scaleX(1); }
+    }
+    .bar {
+      transform-origin: left center;
+      animation: fillBar 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .b1 { animation-delay: 0.1s; }
+    .b2 { animation-delay: 0.25s; }
+    .b3 { animation-delay: 0.4s; }
+    .b4 { animation-delay: 0.55s; }
+    .b5 { animation-delay: 0.7s; }
+    .b6 { animation-delay: 0.85s; }
+  </style>
+
+  <!-- Outer Bento Card -->
+  <rect x="1" y="1" width="858" height="236" rx="14" fill="#FFF8FA" stroke="#FAD1E1" stroke-width="2"/>
+
+  <!-- Dashboard Top Header Bar -->
+  <path d="M2 15C2 7.8203 7.8203 2 15 2H845C852.18 2 858 7.8203 858 15V38H2V15Z" fill="#FAD1E1"/>
+  <text x="20" y="24" class="s-title">TECH STACK &amp; ENGINEERING MATRIX // FULL-STACK + DATA</text>
+  <rect x="716" y="10" width="124" height="20" rx="10" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="733" y="23" class="s-badge">STACK // 2026</text>
+
+  <!-- Left Column Progress Bars -->
+  <!-- Row 1: Python, pandas & matplotlib -->
+  <text x="24" y="64" class="s-name">PYTHON // PANDAS &amp; MATPLOTLIB</text>
+  <text x="385" y="64" class="s-pct">95%</text>
+  <rect x="24" y="71" width="388" height="12" rx="6" fill="#FFF0F5" stroke="#FAD1E1" stroke-width="1"/>
+  <rect x="24" y="71" width="368" height="12" rx="6" fill="#C94A7C" class="bar b1"/>
+
+  <!-- Row 2: React & TypeScript -->
+  <text x="24" y="110" class="s-name">REACT // TYPESCRIPT &amp; TANSTACK</text>
+  <text x="385" y="110" class="s-pct">90%</text>
+  <rect x="24" y="117" width="388" height="12" rx="6" fill="#FFF0F5" stroke="#FAD1E1" stroke-width="1"/>
+  <rect x="24" y="117" width="349" height="12" rx="6" fill="#E86F9E" class="bar b2"/>
+
+  <!-- Row 3: Tailwind CSS & UI Systems -->
+  <text x="24" y="156" class="s-name">TAILWIND CSS // FIGMA &amp; UI/UX</text>
+  <text x="385" y="156" class="s-pct">92%</text>
+  <rect x="24" y="163" width="388" height="12" rx="6" fill="#FFF0F5" stroke="#FAD1E1" stroke-width="1"/>
+  <rect x="24" y="163" width="357" height="12" rx="6" fill="#F59EC1" class="bar b3"/>
+
+  <!-- Right Column Progress Bars -->
+  <!-- Row 4: Supabase & PostgreSQL -->
+  <text x="448" y="64" class="s-name">SUPABASE // POSTGRESQL &amp; AUTH</text>
+  <text x="809" y="64" class="s-pct">88%</text>
+  <rect x="448" y="71" width="388" height="12" rx="6" fill="#FFF0F5" stroke="#FAD1E1" stroke-width="1"/>
+  <rect x="448" y="71" width="341" height="12" rx="6" fill="#E86F9E" class="bar b4"/>
+
+  <!-- Row 5: Relational Ops & Automation -->
+  <text x="448" y="110" class="s-name">DATA OPS // APPS SCRIPT &amp; LOGIC</text>
+  <text x="809" y="110" class="s-pct">94%</text>
+  <rect x="448" y="117" width="388" height="12" rx="6" fill="#FFF0F5" stroke="#FAD1E1" stroke-width="1"/>
+  <rect x="448" y="117" width="365" height="12" rx="6" fill="#C94A7C" class="bar b5"/>
+
+  <!-- Row 6: Git, CI/CD & Embedded C++ -->
+  <text x="448" y="156" class="s-name">GIT / CI-CD // ARDUINO &amp; C++</text>
+  <text x="809" y="156" class="s-pct">84%</text>
+  <rect x="448" y="163" width="388" height="12" rx="6" fill="#FFF0F5" stroke="#FAD1E1" stroke-width="1"/>
+  <rect x="448" y="163" width="326" height="12" rx="6" fill="#F59EC1" class="bar b6"/>
+
+  <!-- Bottom Tool Pills Row -->
+  <rect x="24" y="194" width="66" height="22" rx="11" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="38" y="208" class="s-tag">PYTHON</text>
+
+  <rect x="98" y="194" width="90" height="22" rx="11" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="111" y="208" class="s-tag">TYPESCRIPT</text>
+
+  <rect x="196" y="194" width="62" height="22" rx="11" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="209" y="208" class="s-tag">REACT</text>
+
+  <rect x="266" y="194" width="82" height="22" rx="11" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="279" y="208" class="s-tag">SUPABASE</text>
+
+  <rect x="356" y="194" width="76" height="22" rx="11" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="369" y="208" class="s-tag">POSTGRES</text>
+
+  <rect x="440" y="194" width="76" height="22" rx="11" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="454" y="208" class="s-tag">TAILWIND</text>
+
+  <rect x="524" y="194" width="74" height="22" rx="11" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="539" y="208" class="s-tag">NETLIFY</text>
+
+  <rect x="606" y="194" width="68" height="22" rx="11" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="620" y="208" class="s-tag">VERCEL</text>
+
+  <rect x="682" y="194" width="72" height="22" rx="11" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="696" y="208" class="s-tag">ARDUINO</text>
+
+  <rect x="762" y="194" width="74" height="22" rx="11" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="779" y="208" class="s-tag">GITHUB</text>
+</svg>
