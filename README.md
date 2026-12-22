@@ -37,6 +37,8 @@
 <img src="https://img.shields.io/badge/Git-FAD1E1?style=flat&logo=git&logoColor=C94A7C" alt="Git" />
 <img src="https://img.shields.io/badge/Vercel-FFF0F5?style=flat&logo=vercel&logoColor=C94A7C" alt="Vercel" />
 <img src="https://img.shields.io/badge/Figma-FAD1E1?style=flat&logo=figma&logoColor=C94A7C" alt="Figma" />
+
+  
 </div>
 
 <div align="center">
