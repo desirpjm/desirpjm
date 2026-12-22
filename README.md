@@ -40,6 +40,8 @@
 
   
 </div>
+<br />
+<br />
 
 <div align="center">
   <img src="./assets/kpi-cards.svg" alt="Portfolio Metrics — HerPrior, Girls Who Code, CGG Ops, NASA Space Apps" width="100%" />
