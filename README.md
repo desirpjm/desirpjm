@@ -19,28 +19,26 @@
 </div>
 
 <br />
-
 <div align="center">
-<img src="https://img.shields.io/badge/Python-FFF0F5?style=flat&logo=python&logoColor=C94A7C" alt="Python" />
-<img src="https://img.shields.io/badge/Pandas-FAD1E1?style=flat&logo=pandas&logoColor=C94A7C" alt="Pandas" />
-<img src="https://img.shields.io/badge/React-FFF0F5?style=flat&logo=react&logoColor=C94A7C" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-FAD1E1?style=flat&logo=typescript&logoColor=C94A7C" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-FFF0F5?style=flat&logo=javascript&logoColor=C94A7C" alt="JavaScript" />
-<img src="https://img.shields.io/badge/HTML5-FAD1E1?style=flat&logo=html5&logoColor=C94A7C" alt="HTML5" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-FFF0F5?style=flat&logo=tailwindcss&logoColor=C94A7C" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Vite-FAD1E1?style=flat&logo=vite&logoColor=C94A7C" alt="Vite" />
-<img src="https://img.shields.io/badge/Supabase-FFF0F5?style=flat&logo=supabase&logoColor=C94A7C" alt="Supabase" />
-<img src="https://img.shields.io/badge/PostgreSQL-FAD1E1?style=flat&logo=postgresql&logoColor=C94A7C" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Apps_Script-FFF0F5?style=flat&logo=googleappsscript&logoColor=C94A7C" alt="Google Apps Script" />
-<img src="https://img.shields.io/badge/C++-FAD1E1?style=flat&logo=cplusplus&logoColor=C94A7C" alt="C++" />
-<img src="https://img.shields.io/badge/Arduino-FFF0F5?style=flat&logo=arduino&logoColor=C94A7C" alt="Arduino" />
-<img src="https://img.shields.io/badge/Git-FAD1E1?style=flat&logo=git&logoColor=C94A7C" alt="Git" />
-<img src="https://img.shields.io/badge/Vercel-FFF0F5?style=flat&logo=vercel&logoColor=C94A7C" alt="Vercel" />
-<img src="https://img.shields.io/badge/Figma-FAD1E1?style=flat&logo=figma&logoColor=C94A7C" alt="Figma" />
-
-  
+<img src="https://cdn.simpleicons.org/python/C94A7C" width="22" height="22" alt="Python" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/pandas/E86F9E" width="22" height="22" alt="Pandas" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/react/C94A7C" width="22" height="22" alt="React" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/typescript/E86F9E" width="22" height="22" alt="TypeScript" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/javascript/C94A7C" width="22" height="22" alt="JavaScript" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/html5/E86F9E" width="22" height="22" alt="HTML5" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/tailwindcss/C94A7C" width="22" height="22" alt="Tailwind CSS" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/supabase/E86F9E" width="22" height="22" alt="Supabase" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/postgresql/C94A7C" width="22" height="22" alt="PostgreSQL" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/googleappsscript/E86F9E" width="22" height="22" alt="Google Apps Script" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/googlesheets/C94A7C" width="22" height="22" alt="Google Sheets" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/cplusplus/E86F9E" width="22" height="22" alt="C++" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/arduino/C94A7C" width="22" height="22" alt="Arduino" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/git/E86F9E" width="22" height="22" alt="Git" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/figma/C94A7C" width="22" height="22" alt="Figma" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/canva/E86F9E" width="22" height="22" alt="Canva" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/wix/C94A7C" width="22" height="22" alt="Wix" />&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/notion/E86F9E" width="22" height="22" alt="Notion" />
 </div>
-<br />
 <br />
 
 <div align="center">
