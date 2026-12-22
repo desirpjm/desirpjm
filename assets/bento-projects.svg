@@ -1,0 +1,77 @@
+<svg width="860" height="336" viewBox="0 0 860 336" fill="none" xmlns="http://w3.org/2000/svg">
+  <!-- Outer Bento Card -->
+  <rect x="1" y="1" width="858" height="334" rx="14" fill="#FFF8FA" stroke="#FAD1E1" stroke-width="2"/>
+
+  <!-- Dashboard Top Header Bar -->
+  <path d="M2 15C2 7.8203 7.8203 2 15 2H845C852.18 2 858 7.8203 858 15V38H2V15Z" fill="#FAD1E1"/>
+  <text x="20" y="24" font-family="Courier New, monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#C94A7C">03 // FEATURED ENGINEERING &amp; DATA BUILDS</text>
+  <rect x="706" y="10" width="134" height="20" rx="10" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="724" y="23" font-family="Courier New, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#C94A7C">5 BUILDS • 2026</text>
+
+  <!-- Sub-header Row -->
+  <rect x="2" y="38" width="856" height="28" fill="#FFF0F5"/>
+  <line x1="2" y1="66" x2="858" y2="66" stroke="#FAD1E1" stroke-width="1.5"/>
+  <text x="20" y="56" font-family="Courier New, monospace" font-size="11" font-weight="700" fill="#C94A7C">PROJECT</text>
+  <text x="225" y="56" font-family="Courier New, monospace" font-size="11" font-weight="700" fill="#C94A7C">ARCHITECTURE &amp; IMPACT</text>
+  <text x="645" y="56" font-family="Courier New, monospace" font-size="11" font-weight="700" fill="#C94A7C">CORE STACK</text>
+
+  <!-- Row 1: HerPrior -->
+  <text x="20" y="90" font-family="sans-serif" font-size="12" font-weight="700" fill="#C94A7C">✦ HerPrior</text>
+  <text x="20" y="105" font-family="sans-serif" font-size="10" fill="#E86F9E">Clinical Symptom Translator</text>
+  <text x="225" y="90" font-family="sans-serif" font-size="11" fill="#7A294A">Privacy-first health app indexing <tspan font-weight="700" fill="#C94A7C">2,047 WHO ICD-10</tspan> codes</text>
+  <text x="225" y="105" font-family="sans-serif" font-size="10.5" fill="#9E3B63">Relational clinical lookups, auth &amp; zero data retention</text>
+  <rect x="645" y="79" width="54" height="18" rx="9" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="655" y="91" font-family="Courier New, monospace" font-size="9.5" font-weight="700" fill="#C94A7C">REACT</text>
+  <rect x="705" y="79" width="76" height="18" rx="9" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="714" y="91" font-family="Courier New, monospace" font-size="9.5" font-weight="700" fill="#C94A7C">SUPABASE</text>
+  <rect x="645" y="101" width="84" height="18" rx="9" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="654" y="113" font-family="Courier New, monospace" font-size="9.5" font-weight="700" fill="#C94A7C">TYPESCRIPT</text>
+  <line x1="16" y1="124" x2="844" y2="124" stroke="#FAD1E1" stroke-width="1"/>
+
+  <!-- Row 2: AETHER -->
+  <text x="20" y="144" font-family="sans-serif" font-size="12" font-weight="700" fill="#C94A7C">✦ AETHER</text>
+  <text x="20" y="159" font-family="sans-serif" font-size="10" fill="#E86F9E">NASA Space Apps 2026</text>
+  <text x="225" y="144" font-family="sans-serif" font-size="11" fill="#7A294A">Offline astronaut biometric &amp; life-support telemetry console</text>
+  <text x="225" y="159" font-family="sans-serif" font-size="10.5" fill="#9E3B63">Models NASA HRP hazards, anatomy nodes &amp; Mars latency</text>
+  <rect x="645" y="133" width="54" height="18" rx="9" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="655" y="145" font-family="Courier New, monospace" font-size="9.5" font-weight="700" fill="#C94A7C">REACT</text>
+  <rect x="705" y="133" width="84" height="18" rx="9" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="714" y="145" font-family="Courier New, monospace" font-size="9.5" font-weight="700" fill="#C94A7C">TYPESCRIPT</text>
+  <rect x="645" y="155" width="96" height="18" rx="9" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="654" y="167" font-family="Courier New, monospace" font-size="9.5" font-weight="700" fill="#C94A7C">NASA-STD-3001</text>
+  <line x1="16" y1="178" x2="844" y2="178" stroke="#FAD1E1" stroke-width="1"/>
+
+  <!-- Row 3: Talking Data & LivWell -->
+  <text x="20" y="198" font-family="sans-serif" font-size="12" font-weight="700" fill="#C94A7C">✦ Talking Data &amp; LivWell</text>
+  <text x="20" y="213" font-family="sans-serif" font-size="10" fill="#E86F9E">GWC Spotlight Research</text>
+  <text x="225" y="198" font-family="sans-serif" font-size="11" fill="#7A294A">Python EDA across <tspan font-weight="700" fill="#C94A7C">9,000+</tspan> Drama films &amp; LivWell Pakistan</text>
+  <text x="225" y="213" font-family="sans-serif" font-size="10.5" fill="#9E3B63">Statistical modeling of women's employment trends</text>
+  <rect x="645" y="187" width="60" height="18" rx="9" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="655" y="199" font-family="Courier New, monospace" font-size="9.5" font-weight="700" fill="#C94A7C">PYTHON</text>
+  <rect x="711" y="187" width="60" height="18" rx="9" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="721" y="199" font-family="Courier New, monospace" font-size="9.5" font-weight="700" fill="#C94A7C">PANDAS</text>
+  <rect x="645" y="209" width="84" height="18" rx="9" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="654" y="221" font-family="Courier New, monospace" font-size="9.5" font-weight="700" fill="#C94A7C">MATPLOTLIB</text>
+  <line x1="16" y1="232" x2="844" y2="232" stroke="#FAD1E1" stroke-width="1"/>
+
+  <!-- Row 4: CGG Ops Engine -->
+  <text x="20" y="252" font-family="sans-serif" font-size="12" font-weight="700" fill="#C94A7C">✦ CGG Ops Engine</text>
+  <text x="20" y="267" font-family="sans-serif" font-size="10" fill="#E86F9E">Automated Matching System</text>
+  <text x="225" y="252" font-family="sans-serif" font-size="11" fill="#7A294A">Relational tracker &amp; automated scoring for <tspan font-weight="700" fill="#C94A7C">250+</tspan> applicants</text>
+  <text x="225" y="267" font-family="sans-serif" font-size="10.5" fill="#9E3B63">Ranks Top 3 best-fit mentors by industry &amp; availability</text>
+  <rect x="645" y="241" width="90" height="18" rx="9" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="654" y="253" font-family="Courier New, monospace" font-size="9.5" font-weight="700" fill="#C94A7C">APPS SCRIPT</text>
+  <rect x="645" y="263" width="114" height="18" rx="9" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="654" y="275" font-family="Courier New, monospace" font-size="9.5" font-weight="700" fill="#C94A7C">RELATIONAL OPS</text>
+  <line x1="16" y1="286" x2="844" y2="286" stroke="#FAD1E1" stroke-width="1"/>
+
+  <!-- Row 5: Haniacore -->
+  <text x="20" y="306" font-family="sans-serif" font-size="12" font-weight="700" fill="#C94A7C">✦ Haniacore</text>
+  <text x="20" y="321" font-family="sans-serif" font-size="10" fill="#E86F9E">Visual Identity &amp; Editorial</text>
+  <text x="225" y="306" font-family="sans-serif" font-size="11" fill="#7A294A">Multidisciplinary design archive: brand identities, lookbooks &amp; zines</text>
+  <text x="225" y="321" font-family="sans-serif" font-size="10.5" fill="#9E3B63">Featured branding for Minz Matcha, Verdelle &amp; fléur</text>
+  <rect x="645" y="295" width="76" height="18" rx="9" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="654" y="307" font-family="Courier New, monospace" font-size="9.5" font-weight="700" fill="#C94A7C">BRANDING</text>
+  <rect x="727" y="295" width="76" height="18" rx="9" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
+  <text x="736" y="307" font-family="Courier New, monospace" font-size="9.5" font-weight="700" fill="#C94A7C">EDITORIAL</text>
+</svg>
