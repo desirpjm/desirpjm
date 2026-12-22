@@ -21,6 +21,19 @@
 <br />
 
 <div align="center">
+<img src="https://img.shields.io/badge/Python-FFF0F5?style=for-the-badge&logo=python&logoColor=C94A7C" alt="Python" />
+<img src="https://img.shields.io/badge/Pandas-FAD1E1?style=for-the-badge&logo=pandas&logoColor=C94A7C" alt="Pandas" />
+<img src="https://img.shields.io/badge/React-FFF0F5?style=for-the-badge&logo=react&logoColor=C94A7C" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-FAD1E1?style=for-the-badge&logo=typescript&logoColor=C94A7C" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-FFF0F5?style=for-the-badge&logo=tailwindcss&logoColor=C94A7C" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Supabase-FAD1E1?style=for-the-badge&logo=supabase&logoColor=C94A7C" alt="Supabase" />
+<img src="https://img.shields.io/badge/PostgreSQL-FFF0F5?style=for-the-badge&logo=postgresql&logoColor=C94A7C" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Git-FAD1E1?style=for-the-badge&logo=git&logoColor=C94A7C" alt="Git" />
+<img src="https://img.shields.io/badge/Arduino-FFF0F5?style=for-the-badge&logo=arduino&logoColor=C94A7C" alt="Arduino" />
+<img src="https://img.shields.io/badge/Figma-FAD1E1?style=for-the-badge&logo=figma&logoColor=C94A7C" alt="Figma" />
+</div>
+
+<div align="center">
   <img src="./assets/kpi-cards.svg" alt="Portfolio Metrics — HerPrior, Girls Who Code, CGG Ops, NASA Space Apps" width="100%" />
 </div>
 
