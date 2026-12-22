@@ -1,0 +1,48 @@
+<svg width="860" height="232" viewBox="0 0 860 232" fill="none" xmlns="http://www.w3.org/2000/svg">>
+  <!-- Left Card: 01 // Workspace & Focus -->
+  <rect x="1" y="1" width="420" height="230" rx="14" fill="#FFF8FA" stroke="#FAD1E1" stroke-width="2"/>
+  <path d="M2 15C2 7.8203 7.8203 2 15 2H407C414.18 2 420 7.8203 420 15V36H2V15Z" fill="#FAD1E1"/>
+  <text x="18" y="23" font-family="Courier New, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#C94A7C">01 // WORKSPACE &amp; FOCUS</text>
+  <circle cx="402" cy="19" r="4" fill="#C94A7C">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="18" y="60" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#C94A7C">Hey, I'm Hania (@desirpjm) — 18 y/o builder</text>
+  <text x="18" y="77" font-family="sans-serif" font-size="11" fill="#9E3B63">Blending Python data science, full-stack web apps &amp; UI.</text>
+
+  <circle cx="23" cy="103" r="3" fill="#E86F9E"/>
+  <text x="34" y="107" font-family="sans-serif" font-size="11" fill="#7A294A"><tspan font-weight="700" fill="#C94A7C">Engineering:</tspan> Privacy-first health &amp; telemetry apps</text>
+
+  <circle cx="23" cy="131" r="3" fill="#E86F9E"/>
+  <text x="34" y="135" font-family="sans-serif" font-size="11" fill="#7A294A"><tspan font-weight="700" fill="#C94A7C">Data &amp; AI:</tspan> Statistical modeling (pandas, matplotlib)</text>
+
+  <circle cx="23" cy="159" r="3" fill="#E86F9E"/>
+  <text x="34" y="163" font-family="sans-serif" font-size="11" fill="#7A294A"><tspan font-weight="700" fill="#C94A7C">Design:</tspan> Brand identities (Minz Matcha, Verdelle, fléur)</text>
+
+  <circle cx="23" cy="187" r="3" fill="#E86F9E"/>
+  <text x="34" y="191" font-family="sans-serif" font-size="11" fill="#7A294A"><tspan font-weight="700" fill="#C94A7C">Exploring:</tspan> Embedded C++ / Arduino &amp; PostgreSQL</text>
+
+  <!-- Right Card: 02 // Credentials & Honors -->
+  <rect x="439" y="1" width="420" height="230" rx="14" fill="#FFF8FA" stroke="#FAD1E1" stroke-width="2"/>
+  <path d="M440 15C440 7.8203 445.82 2 453 2H845C852.18 2 858 7.8203 858 15V36H440V15Z" fill="#FAD1E1"/>
+  <text x="456" y="23" font-family="Courier New, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#C94A7C">02 // CREDENTIALS &amp; HONORS</text>
+  <circle cx="840" cy="19" r="4" fill="#C94A7C">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <circle cx="461" cy="61" r="3" fill="#E86F9E"/>
+  <text x="472" y="65" font-family="sans-serif" font-size="11" fill="#7A294A"><tspan font-weight="700" fill="#C94A7C">Girls Who Code (2026):</tspan> Top 9 Spotlight Speaker</text>
+  <text x="472" y="80" font-family="sans-serif" font-size="10.5" fill="#9E3B63">Selected out of 2,000+ global Fall Pathways participants</text>
+
+  <circle cx="461" cy="105" r="3" fill="#E86F9E"/>
+  <text x="472" y="109" font-family="sans-serif" font-size="11" fill="#7A294A"><tspan font-weight="700" fill="#C94A7C">NASA Space Apps 2026:</tspan> Solo AETHER Telemetry App</text>
+  <text x="472" y="124" font-family="sans-serif" font-size="10.5" fill="#9E3B63">Offline astronaut biometric &amp; life-support dashboard</text>
+
+  <circle cx="461" cy="149" r="3" fill="#E86F9E"/>
+  <text x="472" y="153" font-family="sans-serif" font-size="11" fill="#7A294A"><tspan font-weight="700" fill="#C94A7C">Career Girl Global:</tspan> Ops Lead &amp; Matching Engine</text>
+  <text x="472" y="168" font-family="sans-serif" font-size="10.5" fill="#9E3B63">Automated mentor-mentee pairing for 250+ applicants</text>
+
+  <circle cx="461" cy="193" r="3" fill="#E86F9E"/>
+  <text x="472" y="197" font-family="sans-serif" font-size="11" fill="#7A294A"><tspan font-weight="700" fill="#C94A7C">Academics:</tspan> Harvard CS50x (at 14) • CIE A-Levels</text>
+  <text x="472" y="212" font-family="sans-serif" font-size="10.5" fill="#9E3B63">Computer Science (9618), Mathematics (9709) &amp; Accounting</text>
+</svg>
