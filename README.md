@@ -1,4 +1,10 @@
 <div align="center">
+  <img src="./assets/header.gif" alt="Hania Aamir — Data Science, Full-Stack & Systems" width="100%" />
+</div>
+
+<br />
+
+<div align="center">
   <table>
     <tr>
       <td align="left">
