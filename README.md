@@ -46,5 +46,5 @@
 
 <div align="center">
   <img src="./assets/strawberry.png" width="18" alt="" /><br />
-  <sub><em>"Disciplined systems, deterministic logic, and hyper-aesthetic interfaces — building software that is as thoughtful as it is functional."</em> ˚₊‧꒰ა ☆ ໒꒱ ‧₊˚</sub>
+  <sub><em>"building software that is as thoughtful as it is functional."</em> ˚₊‧꒰ა ☆ ໒꒱ ‧₊˚</sub>
 </div>
