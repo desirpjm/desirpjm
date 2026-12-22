@@ -138,7 +138,7 @@
       </blockquote>
     </td>
     <td valign="middle">
-      • <strong>LinkedIn:</strong> <a href="https://linkedin.com">Hania Aamir</a><br />
+      • <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/hania-aamir-b64aa9337/">Hania Aamir</a><br />
       • <strong>Design Portfolio:</strong> <a href="https://ethereallyhania.wixsite.com/haniacore">Haniacore</a><br />
       • <strong>AETHER:</strong> <a href="https://aether-nasa-telemetry.vercel.app/">Live App</a> • <a href="https://github.com/desirpjm/aether">Repo</a><br />
       • <strong>HerPrior:</strong> <a href="https://herprior.netlify.app/">Live App</a>
