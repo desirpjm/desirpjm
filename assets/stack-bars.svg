@@ -6,7 +6,8 @@
   <path d="M2 15C2 7.8203 7.8203 2 15 2H845C852.18 2 858 7.8203 858 15V38H2V15Z" fill="#FAD1E1"/>
   <text x="20" y="24" font-family="Courier New, monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#C94A7C">TECH STACK &amp; ENGINEERING MATRIX // FULL-STACK + DATA</text>
   <rect x="706" y="10" width="134" height="20" rx="10" fill="#FFF0F5" stroke="#F59EC1" stroke-width="1"/>
-  <text x="723" y="23" font-family="Courier New, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#C94A7C">PRODUCTION STACK</text>
+    <text x="773" y="23" text-anchor="middle" font-family="Courier New, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#C94A7C">PRODUCTION STACK</text>
+
 
   <!-- Row 1: Data Science & AI -->
   <text x="24" y="68" font-family="Courier New, monospace" font-size="11.5" font-weight="700" fill="#C94A7C">DATA SCIENCE &amp; AI</text>
