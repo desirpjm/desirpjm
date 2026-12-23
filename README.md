@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.gif" alt="Hania Aamir — Data Science, Full-Stack & Systems" width="75%" />
+  <img src="./assets/header.gif" alt="Hania Aamir — Data Science, Full-Stack & Systems" width="76%" />
 </div>
 
 <br />
